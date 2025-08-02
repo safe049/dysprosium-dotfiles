@@ -1,0 +1,38 @@
+/* ~/.config/rofi/config.rasi */
+configuration {
+    font:                            "JetBrainsMono Nerd Font 12, Noto Sans CJK SC 12, WenQuanYi Zen Hei 12";
+    location:                        0;
+    separator-style:                 "solid";
+    show-icons:                      true;
+    icon-theme:                      "Papirus";
+    display-drun:                    "  Apps";
+    display-run:                     "  Run";
+    display-window:                  "  Windows";
+    display-ssh:                     "  SSH";
+    display-filebrowser:             "  Files";
+    
+    drun-display-format:             "{name}";
+    drun-show-actions:               false;
+    disable-history:                 false;
+    hide-scrollbar:                  true;
+    sidebar-mode:                    false;
+    
+    matching:                        "fuzzy";
+    case-sensitive:                  false;
+    cycle:                           true;
+    follow:                          "none";
+    
+    markup-rows:                     true;
+    multi-select:                    false;
+    
+    kb-row-down:                     "Down,Control+n";
+    kb-row-up:                       "Up,Control+p";
+    kb-remove-char-back:             "BackSpace";
+    kb-remove-char-forward:          "Delete";
+    kb-mode-next:                    "Shift+Right";
+    kb-mode-previous:                "Shift+Left";
+    kb-accept-entry:                 "Return,KP_Enter";
+    kb-cancel:                       "Escape,Control+g";
+}
+
+@theme "~/.config/rofi/theme.rasi"

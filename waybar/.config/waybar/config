@@ -1,0 +1,91 @@
+// ~/.config/waybar/config
+{
+    "layer": "top",
+    "position": "top",
+    "height": 35,
+    "spacing": 10,
+    "margin": "15 9 3 9",
+    "modules-left": ["custom/launcher", "hyprland/workspaces", "custom/separator"],
+    "modules-center": ["hyprland/window"],
+    "modules-right": [
+        "custom/updates",
+        "custom/weather",
+        "pulseaudio",
+        "network",
+        "battery",
+        "clock",
+        "tray"
+    ],
+
+    "custom/launcher": {
+        "format": "",
+        "on-click": "rofi -show drun",
+        "tooltip": false
+    },
+
+    "hyprland/workspaces": {
+        "format": "{name}",
+        "on-click": "activate",
+        "persistent_workspaces": {
+            "1": [], "2": [], "3": [], "4": [], "5": []
+        }
+    },
+
+    "hyprland/window": {
+        "format": "{}",
+        "max-length": 50
+    },
+
+    "clock": {
+        "format": "{:%I:%M %p   %m/%d}",
+        "tooltip-format": "{:%A, %B %d, %Y}"
+    },
+
+    "pulseaudio": {
+        "format": " {volume}%",
+        "format-muted": " Muted",
+        "on-click": "pavucontrol",
+        "scroll-step": 5,
+        "icons": {
+            "headphone": "",
+            "hands-free": "󰋎",
+            "headset": "󰋎",
+            "phone": "",
+            "portable": "",
+            "car": "",
+            "default": ""
+        }
+    },
+
+    "network": {
+        "format-wifi": " {essid}",
+        "format-ethernet": " Wired",
+        "format-disconnected": "󰌙 Disconnected",
+        "tooltip-format": "{ifname} via {gwaddr}",
+        "on-click": "nm-connection-editor"
+    },
+
+    "battery": {
+        "format": "{icon} {capacity}%",
+        "format-icons": ["", "", "", "", ""],
+        "format-full": " Full",
+        "interval": 30
+    },
+
+    "custom/updates": {
+        "format": "󰚰 {}",
+        "interval": 3600,
+        "exec": "checkupdates | wc -l",
+        "on-click": "kitty -e sudo pacman -Syu"
+    },
+
+
+    "tray": {
+        "icon-size": 16,
+        "spacing": 5
+    },
+
+    "custom/separator": {
+        "format": "|"
+    }
+}

@@ -1,0 +1,85 @@
+/* ~/.config/waybar/style.css */
+* {
+    border: none;
+    border-radius: 12px;
+    font-family: "JetBrainsMono Nerd Font", "Noto Sans CJK SC", "WenQuanYi Zen Hei", sans-serif;
+    font-size: 14px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: rgba(30, 30, 30, 0.85);
+    border: 1px solid rgba(100, 100, 100, 0.4);
+}
+
+#workspaces {
+    margin: 0 5px;
+}
+
+#workspaces button {
+    padding: 0 5px;
+    color: #a0a0a0;
+    background: transparent;
+}
+
+#workspaces button.active {
+    color: #ffffff;
+    border-bottom: 2px solid #cccccc;
+}
+
+#workspaces button:hover {
+    box-shadow: inherit;
+    text-shadow: inherit;
+    color: #ffffff;
+}
+
+#custom-launcher {
+    font-size: 18px;
+    padding-left: 10px;
+    padding-right: 8px;
+    color: #cccccc;
+}
+
+#clock, #pulseaudio, #network, #battery, #custom-updates, #custom-weather {
+    padding: 0 10px;
+    color: #ffffff;
+    background: rgba(50, 50, 50, 0.7);
+    margin: 0 2px;
+}
+
+#clock {
+    font-weight: bold;
+    color: #e0e0e0;
+}
+
+#pulseaudio.muted {
+    color: #ff7070;
+}
+
+#network.disconnected {
+    color: #808080;
+}
+
+#battery.critical:not(.charging) {
+    color: #ff7070;
+}
+
+#tray {
+    padding: 0 8px;
+    margin-right: 5px;
+}
+
+#custom-separator {
+    color: #606060;
+    margin: 0 5px;
+}
+
+tooltip {
+    background: rgba(40, 40, 40, 0.95);
+    border: 1px solid rgba(120, 120, 120, 0.6);
+    border-radius: 8px;
+}
+
+tooltip label {
+    color: #ffffff;
+}
